@@ -1,4 +1,4 @@
-# Automation
+# IT Automation
 
 Trimester 1: Foundations of Enterprise ITSM & Architecture
 Focuses on aligning IT services with business value, establishing data structures, and mastering process design.
